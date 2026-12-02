@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 279
-**Last updated:** 2026-11-27
+**Total repos published:** 281
+**Last updated:** 2026-12-02
 
 ## Catalog
 
@@ -46,6 +46,7 @@
 - [Clarification on the Qwen-image-2.1 license](https://github.com/musman550/musfira-ai-clarification-on-the-qwen-image-21-license)
 - [Claude Fable 5.1 is generally available in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-fable-51-is-generally-available-in-github-copilot)
 - [Claude Haiku 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-haiku-55-in-github-copilot)
+- [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.com/musman550/musfira-ai-claude-opus-48-fast-deprecated-on-november-30-2026)
 - [Claude Opus 5.5 is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-opus-55-is-now-available-in-github-copilot)
 - [Claude Sonnet 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-sonnet-55-in-github-copilot)
 - [Code coverage uploads now flag invalid report formats](https://github.com/musman550/musfira-ai-code-coverage-uploads-now-flag-invalid-report-formats)
@@ -243,6 +244,7 @@
 - [Stories coming out about Jensen](https://github.com/musman550/musfira-ai-stories-coming-out-about-jensen)
 - [Swift 1.5 27b: Swift Qwen just got faster](https://github.com/musman550/musfira-ai-swift-15-27b-swift-qwen-just-got-faster)
 - [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://github.com/musman550/musfira-ai-taking-trainium3-to-the-track-generating-videos-with-ltx-25)
+- [Targeted organization model rules are closing down](https://github.com/musman550/musfira-ai-targeted-organization-model-rules-are-closing-down)
 - [tencent/EVIE-8B and EVIE-4.5B (High-Capacity Visual Document Retrieval)](https://github.com/musman550/musfira-ai-tencentevie-8b-and-evie-45b-high-capacity-visual-document-re)
 - [Tencent/Hy4-preview 770B-A49B weight dropped](https://github.com/musman550/musfira-ai-tencenthy4-preview-770b-a49b-weight-dropped)
 - [Terminal Bench 4.0 just dropped, GLM-5.3 is at the same level as Fable 5, accounting for margin of error](https://github.com/musman550/musfira-ai-terminal-bench-40-just-dropped-glm-53-is-at-the-same-level-a)
