@@ -1122,5 +1122,9 @@
   "f4c8bafe69128bee": {
     "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
     "repo": "musfira-ai-claude-opus-48-fast-deprecated-on-november-30-2026"
+  },
+  "fd5d5b937c68bc4c": {
+    "title": "Usage reports now include a user ID column",
+    "repo": "musfira-ai-usage-reports-now-include-a-user-id-column"
   }
 }
