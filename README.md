@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 281
-**Last updated:** 2026-12-02
+**Total repos published:** 282
+**Last updated:** 2026-12-03
 
 ## Catalog
 
@@ -270,6 +270,7 @@
 - [Updates to GitHub secret scanning](https://github.com/musman550/musfira-ai-updates-to-github-secret-scanning)
 - [Usage metrics API adds code review details and addressed rate](https://github.com/musman550/musfira-ai-usage-metrics-api-adds-code-review-details-and-addressed-rat)
 - [Usage metrics API adds usage from tools like OpenCode](https://github.com/musman550/musfira-ai-usage-metrics-api-adds-usage-from-tools-like-opencode)
+- [Usage reports now include a user ID column](https://github.com/musman550/musfira-ai-usage-reports-now-include-a-user-id-column)
 - [Usage reports will include a user ID column starting December 1](https://github.com/musman550/musfira-ai-usage-reports-will-include-a-user-id-column-starting-decembe)
 - [Villager Simulation Game POC Created with Qwen3.8-27B-UD-Q3_K_XL.gguf - 16GB VRAM](https://github.com/musman550/musfira-ai-villager-simulation-game-poc-created-with-qwen38-27b-ud-q3kx)
 - [vote for the Qwen 3.8](https://github.com/musman550/musfira-ai-vote-for-the-qwen-38)
