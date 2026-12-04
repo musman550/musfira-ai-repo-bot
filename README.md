@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 282
-**Last updated:** 2026-12-03
+**Total repos published:** 284
+**Last updated:** 2026-12-04
 
 ## Catalog
 
@@ -51,6 +51,7 @@
 - [Claude Sonnet 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-sonnet-55-in-github-copilot)
 - [Code coverage uploads now flag invalid report formats](https://github.com/musman550/musfira-ai-code-coverage-uploads-now-flag-invalid-report-formats)
 - [CodeQL 2.27.2 improves C++, Go, Rust, and JavaScript analysis](https://github.com/musman550/musfira-ai-codeql-2272-improves-c-go-rust-and-javascript-analysis)
+- [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://github.com/musman550/musfira-ai-codeql-22756-improves-precision-and-updates-bundled-jdk)
 - [CodeQL changes for macOS 27, Xcode 27, and Swift 6.4](https://github.com/musman550/musfira-ai-codeql-changes-for-macos-27-xcode-27-and-swift-64)
 - [Confidential comments on repository security advisories](https://github.com/musman550/musfira-ai-confidential-comments-on-repository-security-advisories)
 - [Configure cost and quality in Copilot auto model selection](https://github.com/musman550/musfira-ai-configure-cost-and-quality-in-copilot-auto-model-selection)
@@ -59,6 +60,7 @@
 - [Copilot code review: API management and review overview updates](https://github.com/musman550/musfira-ai-copilot-code-review-api-management-and-review-overview-updat)
 - [Copilot code review: API support and new default effort level](https://github.com/musman550/musfira-ai-copilot-code-review-api-support-and-new-default-effort-level)
 - [Copilot code review billing will default to the organization](https://github.com/musman550/musfira-ai-copilot-code-review-billing-will-default-to-the-organization)
+- [Copilot code review: Dependency vulnerability and license compliance scans](https://github.com/musman550/musfira-ai-copilot-code-review-dependency-vulnerability-and-license-com)
 - [Copilot code review: New organization billing options and controls](https://github.com/musman550/musfira-ai-copilot-code-review-new-organization-billing-options-and-con)
 - [Copilot impact dashboard now shows feature engagement](https://github.com/musman550/musfira-ai-copilot-impact-dashboard-now-shows-feature-engagement)
 - [Custom skills, agents, and MCP servers in usage metrics API](https://github.com/musman550/musfira-ai-custom-skills-agents-and-mcp-servers-in-usage-metrics-api)
