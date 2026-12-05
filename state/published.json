@@ -1134,5 +1134,17 @@
   "e1f4b8ead622dabe": {
     "title": "Copilot code review: Dependency vulnerability and license compliance scans",
     "repo": "musfira-ai-copilot-code-review-dependency-vulnerability-and-license-com"
+  },
+  "87252c95aa1a0702": {
+    "title": "Billing contact email verification is now available",
+    "repo": "musfira-ai-billing-contact-email-verification-is-now-available"
+  },
+  "37f88b1bf7c92cee": {
+    "title": "Repository code coverage view is now in public preview",
+    "repo": "musfira-ai-repository-code-coverage-view-is-now-in-public-preview"
+  },
+  "94fb7c6c8ef5b6d6": {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "repo": "musfira-ai-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v"
   }
 }
