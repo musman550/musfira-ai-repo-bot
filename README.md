@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 284
-**Last updated:** 2026-12-04
+**Total repos published:** 287
+**Last updated:** 2026-12-05
 
 ## Catalog
 
@@ -35,6 +35,7 @@
 - [Better label management on issues is generally available](https://github.com/musman550/musfira-ai-better-label-management-on-issues-is-generally-available)
 - [Better tools for managing blocked users](https://github.com/musman550/musfira-ai-better-tools-for-managing-blocked-users)
 - [[Bi-Weekly Megathread] Project Showcase](https://github.com/musman550/musfira-ai-bi-weekly-megathread-project-showcase)
+- [Billing contact email verification is now available](https://github.com/musman550/musfira-ai-billing-contact-email-verification-is-now-available)
 - [Blabbermouth AI coding agents hate this one weird trick!](https://github.com/musman550/musfira-ai-blabbermouth-ai-coding-agents-hate-this-one-weird-trick)
 - [Block users directly from security advisories](https://github.com/musman550/musfira-ai-block-users-directly-from-security-advisories)
 - [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](https://github.com/musman550/musfira-ai-botpsy-on-device-personal-assistant-with-a-sub-billion-param)
@@ -171,6 +172,7 @@
 - [MiniMax-M3.1-Flash is coming](https://github.com/musman550/musfira-ai-minimax-m31-flash-is-coming)
 - [MiniMax M3.1 Flash released, Model weights Oct 23](https://github.com/musman550/musfira-ai-minimax-m31-flash-released-model-weights-oct-23)
 - [Models disappearing from Huggingface](https://github.com/musman550/musfira-ai-models-disappearing-from-huggingface)
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://github.com/musman550/musfira-ai-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v)
 - [More predictable notifications on GitHub.com](https://github.com/musman550/musfira-ai-more-predictable-notifications-on-githubcom)
 - [Mozilla Report: China-U.S. AI Model Capability Gap Narrows to 4.4 Months](https://github.com/musman550/musfira-ai-mozilla-report-china-us-ai-model-capability-gap-narrows-to-4)
 - [MTP released for Qwen3.8-Flash-Next-GGUF](https://github.com/musman550/musfira-ai-mtp-released-for-qwen38-flash-next-gguf)
@@ -227,6 +229,7 @@
 - [[Release] ISTA DeepSeek-V4.1-Flash-1017 GSQ-RCO Coder: a 763B model at 1 bit per parameter](https://github.com/musman550/musfira-ai-release-ista-deepseek-v41-flash-1017-gsq-rco-coder-a-763b-mo)
 - [[Release] ISTA GSQ-RCO GGUFs for DeepSeek-V4.1-Flash-1017](https://github.com/musman550/musfira-ai-release-ista-gsq-rco-ggufs-for-deepseek-v41-flash-1017)
 - [Remediate Code Quality findings with agentic autofix](https://github.com/musman550/musfira-ai-remediate-code-quality-findings-with-agentic-autofix)
+- [Repository code coverage view is now in public preview](https://github.com/musman550/musfira-ai-repository-code-coverage-view-is-now-in-public-preview)
 - [Route and orchestrate models with GitHub Copilot Fusion](https://github.com/musman550/musfira-ai-route-and-orchestrate-models-with-github-copilot-fusion)
 - [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://github.com/musman550/musfira-ai-rumble-2-flash-an-open-05b-speech-model-for-40-languages)
 - [Run fast, private agents on-device with LFM2.5-24B-A2B](https://github.com/musman550/musfira-ai-run-fast-private-agents-on-device-with-lfm25-24b-a2b)
