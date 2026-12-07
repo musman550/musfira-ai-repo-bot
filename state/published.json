@@ -1146,5 +1146,9 @@
   "94fb7c6c8ef5b6d6": {
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "repo": "musfira-ai-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v"
+  },
+  "23536277c4b5851d": {
+    "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+    "repo": "musfira-ai-new-github-apps-and-oauth-apps-require-expiring-user-tokens"
   }
 }
