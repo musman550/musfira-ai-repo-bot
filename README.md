@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 287
-**Last updated:** 2026-12-05
+**Total repos published:** 288
+**Last updated:** 2026-12-07
 
 ## Catalog
 
@@ -183,6 +183,7 @@
 - [New Benchmark: The Struggle Bench](https://github.com/musman550/musfira-ai-new-benchmark-the-struggle-bench)
 - [New features and improvements in Copilot for JetBrains](https://github.com/musman550/musfira-ai-new-features-and-improvements-in-copilot-for-jetbrains)
 - [New fields for SecurityAdvisory GraphQL API](https://github.com/musman550/musfira-ai-new-fields-for-securityadvisory-graphql-api)
+- [New GitHub Apps and OAuth apps require expiring user tokens](https://github.com/musman550/musfira-ai-new-github-apps-and-oauth-apps-require-expiring-user-tokens)
 - [New paper from Stanford, Together AI, UIUC, and Meta introduces Hybrid Reasoning Agents. These AI models think mostly in a hidden internal way (faster and cheaper), and only use normal text when they need tools or give the final answer.](https://github.com/musman550/musfira-ai-new-paper-from-stanford-together-ai-uiuc-and-meta-introduces)
 - [New qwen3.8:27b on a 39k line C to single-file HTML / three.js port](https://github.com/musman550/musfira-ai-new-qwen3827b-on-a-39k-line-c-to-single-file-html-threejs-po)
 - [new research: A tiny 109M-parameter model outperforms models up to 72B parameters at image-text alignment, using 42× less training data](https://github.com/musman550/musfira-ai-new-research-a-tiny-109m-parameter-model-outperforms-models)
