@@ -1150,5 +1150,9 @@
   "23536277c4b5851d": {
     "title": "New GitHub Apps and OAuth apps require expiring user tokens",
     "repo": "musfira-ai-new-github-apps-and-oauth-apps-require-expiring-user-tokens"
+  },
+  "cecd16a99d50d627": {
+    "title": "GitHub Copilot in VS Code, November 2026 releases",
+    "repo": "musfira-ai-github-copilot-in-vs-code-november-2026-releases"
   }
 }
