@@ -1154,5 +1154,9 @@
   "cecd16a99d50d627": {
     "title": "GitHub Copilot in VS Code, November 2026 releases",
     "repo": "musfira-ai-github-copilot-in-vs-code-november-2026-releases"
+  },
+  "7cbd079e28e213f0": {
+    "title": "Dependabot alerts now pause on inactive repositories",
+    "repo": "musfira-ai-dependabot-alerts-now-pause-on-inactive-repositories"
   }
 }
