@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 289
-**Last updated:** 2026-12-08
+**Total repos published:** 290
+**Last updated:** 2026-12-09
 
 ## Catalog
 
@@ -78,6 +78,7 @@
 - [DeepSeek v4.1 Flash 1017 for Dwarfstar (ds4)](https://github.com/musman550/musfira-ai-deepseek-v41-flash-1017-for-dwarfstar-ds4)
 - [DeepSeek V4.1 Flash beats Astra on AA's new benchmark](https://github.com/musman550/musfira-ai-deepseek-v41-flash-beats-astra-on-aas-new-benchmark)
 - [DeepSeek-V4.1-Flash surprised ....](https://github.com/musman550/musfira-ai-deepseek-v41-flash-surprised)
+- [Dependabot alerts now pause on inactive repositories](https://github.com/musman550/musfira-ai-dependabot-alerts-now-pause-on-inactive-repositories)
 - [Dependabot alerts REST API now includes dependency versions](https://github.com/musman550/musfira-ai-dependabot-alerts-rest-api-now-includes-dependency-versions)
 - [Dependabot now supports Python 3.15](https://github.com/musman550/musfira-ai-dependabot-now-supports-python-315)
 - [Deprecation notice: All-platform CodeQL bundle](https://github.com/musman550/musfira-ai-deprecation-notice-all-platform-codeql-bundle)
