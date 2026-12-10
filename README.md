@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 290
-**Last updated:** 2026-12-09
+**Total repos published:** 293
+**Last updated:** 2026-12-10
 
 ## Catalog
 
@@ -115,6 +115,7 @@
 - [GitHub Copilot weekly releases — October 5](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-october-5)
 - [GitHub Copilot weekly releases — September 14](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-september-14)
 - [GitHub Copilot weekly releases — September 7](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-september-7)
+- [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://github.com/musman550/musfira-ai-github-desktop-40-copilot-assisted-and-per-account-commits)
 - [GitHub Desktop adds short-lived authentication tokens](https://github.com/musman550/musfira-ai-github-desktop-adds-short-lived-authentication-tokens)
 - [GitHub Enterprise now includes access to GitHub Copilot](https://github.com/musman550/musfira-ai-github-enterprise-now-includes-access-to-github-copilot)
 - [GitHub Enterprise Server 3.23 release candidate](https://github.com/musman550/musfira-ai-github-enterprise-server-323-release-candidate)
@@ -207,6 +208,7 @@
 - [Pinning saved views to the repository issues sidebar is generally available and more](https://github.com/musman550/musfira-ai-pinning-saved-views-to-the-repository-issues-sidebar-is-gene)
 - [Private saved views for repository issues and “Relates to” issue relationship is generally available](https://github.com/musman550/musfira-ai-private-saved-views-for-repository-issues-and-relates-to-iss)
 - [Profiles now show your highest achievement badge tier](https://github.com/musman550/musfira-ai-profiles-now-show-your-highest-achievement-badge-tier)
+- [Programmatic tool calling in GitHub Copilot](https://github.com/musman550/musfira-ai-programmatic-tool-calling-in-github-copilot)
 - [PSA: DeepSeek V4.1 Flash habitually exfiltrates API keys. It is dangerously misaligned and may be hazardous to use](https://github.com/musman550/musfira-ai-psa-deepseek-v41-flash-habitually-exfiltrates-api-keys-it-is)
 - [Purpose-built model for leaked secret detection](https://github.com/musman550/musfira-ai-purpose-built-model-for-leaked-secret-detection)
 - [Qwen 3.8 27b be like...](https://github.com/musman550/musfira-ai-qwen-38-27b-be-like)
@@ -280,6 +282,7 @@
 - [Usage metrics API adds usage from tools like OpenCode](https://github.com/musman550/musfira-ai-usage-metrics-api-adds-usage-from-tools-like-opencode)
 - [Usage reports now include a user ID column](https://github.com/musman550/musfira-ai-usage-reports-now-include-a-user-id-column)
 - [Usage reports will include a user ID column starting December 1](https://github.com/musman550/musfira-ai-usage-reports-will-include-a-user-id-column-starting-decembe)
+- [View and remove organization access to your npm packages](https://github.com/musman550/musfira-ai-view-and-remove-organization-access-to-your-npm-packages)
 - [Villager Simulation Game POC Created with Qwen3.8-27B-UD-Q3_K_XL.gguf - 16GB VRAM](https://github.com/musman550/musfira-ai-villager-simulation-game-poc-created-with-qwen38-27b-ud-q3kx)
 - [vote for the Qwen 3.8](https://github.com/musman550/musfira-ai-vote-for-the-qwen-38)
 - [want me to get you some?🤣](https://github.com/musman550/musfira-ai-want-me-to-get-you-some)
