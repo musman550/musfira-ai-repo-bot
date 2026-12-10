@@ -1158,5 +1158,17 @@
   "7cbd079e28e213f0": {
     "title": "Dependabot alerts now pause on inactive repositories",
     "repo": "musfira-ai-dependabot-alerts-now-pause-on-inactive-repositories"
+  },
+  "cff9eff525429d2f": {
+    "title": "Programmatic tool calling in GitHub Copilot",
+    "repo": "musfira-ai-programmatic-tool-calling-in-github-copilot"
+  },
+  "088cb493333e3da1": {
+    "title": "View and remove organization access to your npm packages",
+    "repo": "musfira-ai-view-and-remove-organization-access-to-your-npm-packages"
+  },
+  "33957d2440f7130d": {
+    "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+    "repo": "musfira-ai-github-desktop-40-copilot-assisted-and-per-account-commits"
   }
 }
