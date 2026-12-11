@@ -1170,5 +1170,9 @@
   "33957d2440f7130d": {
     "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
     "repo": "musfira-ai-github-desktop-40-copilot-assisted-and-per-account-commits"
+  },
+  "fc1795a51f40fec2": {
+    "title": "Issue artifacts are now generally available",
+    "repo": "musfira-ai-issue-artifacts-are-now-generally-available"
   }
 }
