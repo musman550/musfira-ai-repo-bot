@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 293
-**Last updated:** 2026-12-10
+**Total repos published:** 294
+**Last updated:** 2026-12-11
 
 ## Catalog
 
@@ -146,6 +146,7 @@
 - [InternScience/Sage-A1.5 [Finetune of Qwen 3.6 35b-a3b]](https://github.com/musman550/musfira-ai-internsciencesage-a15-finetune-of-qwen-36-35b-a3b)
 - [Introducing Hy4 (open weights soon)](https://github.com/musman550/musfira-ai-introducing-hy4-open-weights-soon)
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://github.com/musman550/musfira-ai-introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-a)
+- [Issue artifacts are now generally available](https://github.com/musman550/musfira-ai-issue-artifacts-are-now-generally-available)
 - [Issue statuses and repository boards are in public preview](https://github.com/musman550/musfira-ai-issue-statuses-and-repository-boards-are-in-public-preview)
 - [Issue types and fields are available for personal accounts](https://github.com/musman550/musfira-ai-issue-types-and-fields-are-available-for-personal-accounts)
 - [It's been too quiet on the other side of the Pacific](https://github.com/musman550/musfira-ai-its-been-too-quiet-on-the-other-side-of-the-pacific)
