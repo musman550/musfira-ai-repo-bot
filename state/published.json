@@ -1174,5 +1174,9 @@
   "fc1795a51f40fec2": {
     "title": "Issue artifacts are now generally available",
     "repo": "musfira-ai-issue-artifacts-are-now-generally-available"
+  },
+  "1334316a521aa9fc": {
+    "title": "Issue statuses and repository boards preview improvements",
+    "repo": "musfira-ai-issue-statuses-and-repository-boards-preview-improvements"
   }
 }
