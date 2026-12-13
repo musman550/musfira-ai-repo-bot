@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 295
-**Last updated:** 2026-12-12
+**Total repos published:** 298
+**Last updated:** 2026-12-13
 
 ## Catalog
 
@@ -125,6 +125,7 @@
 - [Give Your Coding Agents a Memory You Own](https://github.com/musman550/musfira-ai-give-your-coding-agents-a-memory-you-own)
 - [Good Luck Getting a Cheap GPU. AMD Is a 'Data Center First Company,' CEO Says](https://github.com/musman550/musfira-ai-good-luck-getting-a-cheap-gpu-amd-is-a-data-center-first-com)
 - [GPT-6.1 Sol in GitHub Copilot](https://github.com/musman550/musfira-ai-gpt-61-sol-in-github-copilot)
+- [GPT-6.3 Astra in GitHub Copilot](https://github.com/musman550/musfira-ai-gpt-63-astra-in-github-copilot)
 - [Granite 4.2 LLMs: How They're Built](https://github.com/musman550/musfira-ai-granite-42-llms-how-theyre-built)
 - [Granite Switch 4.1.1 — Update models like you update software](https://github.com/musman550/musfira-ai-granite-switch-411-update-models-like-you-update-software)
 - [Grok 4.7 is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-grok-47-is-now-available-in-github-copilot)
@@ -142,6 +143,7 @@
 - [IBM releases SOTA Granite Time Series PatchTST-FM-r2 model with commercial-friendly license](https://github.com/musman550/musfira-ai-ibm-releases-sota-granite-time-series-patchtst-fm-r2-model-w)
 - [Improve Qwen3.8-27b low quants by using a prefiller model that streams from SSD](https://github.com/musman550/musfira-ai-improve-qwen38-27b-low-quants-by-using-a-prefiller-model-tha)
 - [Improvements on the pull request overview in public preview](https://github.com/musman550/musfira-ai-improvements-on-the-pull-request-overview-in-public-preview)
+- [Improvements to GitHub Copilot usage reporting](https://github.com/musman550/musfira-ai-improvements-to-github-copilot-usage-reporting)
 - [incoai/Qwen3.8-Flash-Next-DFlash2](https://github.com/musman550/musfira-ai-incoaiqwen38-flash-next-dflash2)
 - [InternScience/Sage-A1.5 [Finetune of Qwen 3.6 35b-a3b]](https://github.com/musman550/musfira-ai-internsciencesage-a15-finetune-of-qwen-36-35b-a3b)
 - [Introducing Hy4 (open weights soon)](https://github.com/musman550/musfira-ai-introducing-hy4-open-weights-soon)
@@ -269,6 +271,7 @@
 - [Too good to be true? ISTA's GSQ-RCO 2-bit DeepSeek-V4.1-Flash scoring the same as the base model](https://github.com/musman550/musfira-ai-too-good-to-be-true-istas-gsq-rco-2-bit-deepseek-v41-flash-s)
 - [Training a coding model to paint watercolours with TRL and OpenEnv](https://github.com/musman550/musfira-ai-training-a-coding-model-to-paint-watercolours-with-trl-and-o)
 - [Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers](https://github.com/musman550/musfira-ai-training-and-finetuning-multi-vector-embedding-models-with-s)
+- [Training the next Olmo with Google Cloud TPUs](https://github.com/musman550/musfira-ai-training-the-next-olmo-with-google-cloud-tpus)
 - [Transformers now runs llama.cpp quants](https://github.com/musman550/musfira-ai-transformers-now-runs-llamacpp-quants)
 - [Triage role users or higher can now archive pull requests](https://github.com/musman550/musfira-ai-triage-role-users-or-higher-can-now-archive-pull-requests)
 - [Turn notifications into code with GitHub Copilot in Teams](https://github.com/musman550/musfira-ai-turn-notifications-into-code-with-github-copilot-in-teams)
