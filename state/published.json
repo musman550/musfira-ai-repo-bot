@@ -1178,5 +1178,17 @@
   "1334316a521aa9fc": {
     "title": "Issue statuses and repository boards preview improvements",
     "repo": "musfira-ai-issue-statuses-and-repository-boards-preview-improvements"
+  },
+  "7d50a7d1d4728516": {
+    "title": "GPT-6.3 Astra in GitHub Copilot",
+    "repo": "musfira-ai-gpt-63-astra-in-github-copilot"
+  },
+  "a65d63cc85ea4fbc": {
+    "title": "Improvements to GitHub Copilot usage reporting",
+    "repo": "musfira-ai-improvements-to-github-copilot-usage-reporting"
+  },
+  "595b1cb7a815b4b0": {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "repo": "musfira-ai-training-the-next-olmo-with-google-cloud-tpus"
   }
 }
