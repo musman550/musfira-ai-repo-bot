@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 298
-**Last updated:** 2026-12-13
+**Total repos published:** 300
+**Last updated:** 2026-12-15
 
 ## Catalog
 
@@ -205,6 +205,7 @@
 - [OpenAI alleged of stealing mathematicians work](https://github.com/musman550/musfira-ai-openai-alleged-of-stealing-mathematicians-work)
 - [OpenAI's math findings built on stolen user data](https://github.com/musman550/musfira-ai-openais-math-findings-built-on-stolen-user-data)
 - [OpenTelemetry in the GitHub Copilot app](https://github.com/musman550/musfira-ai-opentelemetry-in-the-github-copilot-app)
+- [Package firewall now supports Python packages](https://github.com/musman550/musfira-ai-package-firewall-now-supports-python-packages)
 - [[Paper] EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory](https://github.com/musman550/musfira-ai-paper-engramedit-decoupled-knowledge-updates-in-llms-through)
 - [PewDiePie getting banned twice by OpenAI while making a local model is top-tier comedy 💀](https://github.com/musman550/musfira-ai-pewdiepie-getting-banned-twice-by-openai-while-making-a-loca)
 - [Pi 1.0 released - MCP support now included by default](https://github.com/musman550/musfira-ai-pi-10-released---mcp-support-now-included-by-default)
@@ -212,6 +213,7 @@
 - [Pinning saved views to the repository issues sidebar is generally available and more](https://github.com/musman550/musfira-ai-pinning-saved-views-to-the-repository-issues-sidebar-is-gene)
 - [Private saved views for repository issues and “Relates to” issue relationship is generally available](https://github.com/musman550/musfira-ai-private-saved-views-for-repository-issues-and-relates-to-iss)
 - [Profiles now show your highest achievement badge tier](https://github.com/musman550/musfira-ai-profiles-now-show-your-highest-achievement-badge-tier)
+- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://github.com/musman550/musfira-ai-programmatic-inference-compiling-requests-into-self-verifyin)
 - [Programmatic tool calling in GitHub Copilot](https://github.com/musman550/musfira-ai-programmatic-tool-calling-in-github-copilot)
 - [PSA: DeepSeek V4.1 Flash habitually exfiltrates API keys. It is dangerously misaligned and may be hazardous to use](https://github.com/musman550/musfira-ai-psa-deepseek-v41-flash-habitually-exfiltrates-api-keys-it-is)
 - [Purpose-built model for leaked secret detection](https://github.com/musman550/musfira-ai-purpose-built-model-for-leaked-secret-detection)
