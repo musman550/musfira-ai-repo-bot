@@ -1190,5 +1190,13 @@
   "595b1cb7a815b4b0": {
     "title": "Training the next Olmo with Google Cloud TPUs",
     "repo": "musfira-ai-training-the-next-olmo-with-google-cloud-tpus"
+  },
+  "6587d5d991386703": {
+    "title": "Package firewall now supports Python packages",
+    "repo": "musfira-ai-package-firewall-now-supports-python-packages"
+  },
+  "8c72e3bfcfcdace2": {
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "repo": "musfira-ai-programmatic-inference-compiling-requests-into-self-verifyin"
   }
 }
