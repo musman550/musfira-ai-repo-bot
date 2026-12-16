@@ -1198,5 +1198,9 @@
   "8c72e3bfcfcdace2": {
     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
     "repo": "musfira-ai-programmatic-inference-compiling-requests-into-self-verifyin"
+  },
+  "427dbe7094b45533": {
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "repo": "musfira-ai-kimi-k31-pro-is-now-available-in-github-copilot"
   }
 }
