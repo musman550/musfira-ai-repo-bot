@@ -3,7 +3,7 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 301
+**Total repos published:** 303
 **Last updated:** 2026-12-16
 
 ## Catalog
@@ -247,6 +247,7 @@
 - [Run fast, private agents on-device with LFM2.5-24B-A2B](https://github.com/musman550/musfira-ai-run-fast-private-agents-on-device-with-lfm25-24b-a2b)
 - [S3 audit log streaming with OpenID Connect expands to GHE.com](https://github.com/musman550/musfira-ai-s3-audit-log-streaming-with-openid-connect-expands-to-ghecom)
 - [Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline](https://github.com/musman550/musfira-ai-scaling-indic-pretraining-28-trillion-tokens-and-an-open-dat)
+- [Secret scanning adds detectors for Datadog and Siemens](https://github.com/musman550/musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens)
 - [Secret scanning upgrades detectors, adds SpaceX as partner](https://github.com/musman550/musfira-ai-secret-scanning-upgrades-detectors-adds-spacex-as-partner)
 - [Security advisory permissions are now generally available](https://github.com/musman550/musfira-ai-security-advisory-permissions-are-now-generally-available)
 - [Security extension for the GitHub Copilot app](https://github.com/musman550/musfira-ai-security-extension-for-the-github-copilot-app)
@@ -296,6 +297,7 @@
 - [want me to get you some?🤣](https://github.com/musman550/musfira-ai-want-me-to-get-you-some)
 - [We unlearned CCP alignment from Qwen3.6-35B-A3B: censored/propaganda answers 89.8% → 2.8%, general benchmarks within ~1 point (open weights)](https://github.com/musman550/musfira-ai-we-unlearned-ccp-alignment-from-qwen36-35b-a3b-censoredpropa)
 - [Webhook IP ranges added to the Meta API](https://github.com/musman550/musfira-ai-webhook-ip-ranges-added-to-the-meta-api)
+- [Weekly scheduled AI scans for repositories](https://github.com/musman550/musfira-ai-weekly-scheduled-ai-scans-for-repositories)
 - [Welcome Beam: a 501B open model you can own, customize, and scale](https://github.com/musman550/musfira-ai-welcome-beam-a-501b-open-model-you-can-own-customize-and-sca)
 - [Where is QWEN 4 27b ?](https://github.com/musman550/musfira-ai-where-is-qwen-4-27b)
 - [Where scientists draw the line on AI agents](https://github.com/musman550/musfira-ai-where-scientists-draw-the-line-on-ai-agents)
