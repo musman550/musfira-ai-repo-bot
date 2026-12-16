@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 300
-**Last updated:** 2026-12-15
+**Total repos published:** 301
+**Last updated:** 2026-12-16
 
 ## Catalog
 
@@ -156,6 +156,7 @@
 - [It's official! 192GB Framework](https://github.com/musman550/musfira-ai-its-official-192gb-framework)
 - [Jev isn't new tech. Its marketing targets people who think AI started with LLMs.](https://github.com/musman550/musfira-ai-jev-isnt-new-tech-its-marketing-targets-people-who-think-ai)
 - [Joined the 4x R9700 Club | Initial Benchmarks for QFN 3.8 Below](https://github.com/musman550/musfira-ai-joined-the-4x-r9700-club-initial-benchmarks-for-qfn-38-below)
+- [Kimi K3.1 Pro is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-kimi-k31-pro-is-now-available-in-github-copilot)
 - [Kitten-TTS 2: New Open-source SOTA 1.58 bit TTS (CPU-only with voice cloning, multilingual, emotion control)](https://github.com/musman550/musfira-ai-kitten-tts-2-new-open-source-sota-158-bit-tts-cpu-only-with)
 - [Last week some of South Korea's biggest banks were hit by a cyberattack. We now know the entire hack may have been done by a single person. He used a combined stack of an open-source AI penetration tool named ARTEX, DeepSeek v4.1-Flash, GLM-5.3, Grok 4.6, and Claude Code (CrowdStrike)](https://github.com/musman550/musfira-ai-last-week-some-of-south-koreas-biggest-banks-were-hit-by-a-c)
 - [Lean-QwenFlash: Qwen3.8-Flash-Next (125B) running at ~20 tok/s on 16gb vram and 8gb ram via direct nvme SSD offloading](https://github.com/musman550/musfira-ai-lean-qwenflash-qwen38-flash-next-125b-running-at-20-toks-on)
