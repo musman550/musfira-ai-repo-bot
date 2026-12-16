@@ -1202,5 +1202,13 @@
   "427dbe7094b45533": {
     "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
     "repo": "musfira-ai-kimi-k31-pro-is-now-available-in-github-copilot"
+  },
+  "35ac6a1c4784d979": {
+    "title": "Weekly scheduled AI scans for repositories",
+    "repo": "musfira-ai-weekly-scheduled-ai-scans-for-repositories"
+  },
+  "b7d5d46606bbb097": {
+    "title": "Secret scanning adds detectors for Datadog and Siemens",
+    "repo": "musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens"
   }
 }
