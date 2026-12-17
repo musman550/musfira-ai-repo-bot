@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 303
-**Last updated:** 2026-12-16
+**Total repos published:** 304
+**Last updated:** 2026-12-17
 
 ## Catalog
 
@@ -110,6 +110,7 @@
 - [GitHub Copilot in VS Code, November 2026 releases](https://github.com/musman550/musfira-ai-github-copilot-in-vs-code-november-2026-releases)
 - [GitHub Copilot is now available in JetBrains Air](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-jetbrains-air)
 - [GitHub Copilot is now available in Xcode’s coding assistant](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-xcodes-coding-assistant)
+- [GitHub Copilot is now generally available in Xcode](https://github.com/musman550/musfira-ai-github-copilot-is-now-generally-available-in-xcode)
 - [GitHub Copilot weekly releases — August 31](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-august-31)
 - [GitHub Copilot weekly releases — November 2](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-november-2)
 - [GitHub Copilot weekly releases — October 5](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-october-5)
