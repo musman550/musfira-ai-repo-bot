@@ -1210,5 +1210,9 @@
   "b7d5d46606bbb097": {
     "title": "Secret scanning adds detectors for Datadog and Siemens",
     "repo": "musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens"
+  },
+  "e76bcac01fbda58d": {
+    "title": "GitHub Copilot is now generally available in Xcode",
+    "repo": "musfira-ai-github-copilot-is-now-generally-available-in-xcode"
   }
 }
