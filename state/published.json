@@ -1214,5 +1214,17 @@
   "e76bcac01fbda58d": {
     "title": "GitHub Copilot is now generally available in Xcode",
     "repo": "musfira-ai-github-copilot-is-now-generally-available-in-xcode"
+  },
+  "d1717b661b1a94db": {
+    "title": "Corrected VS Code agent counts in Copilot usage metrics",
+    "repo": "musfira-ai-corrected-vs-code-agent-counts-in-copilot-usage-metrics"
+  },
+  "09d4e4501baa3ef2": {
+    "title": "Customize GitHub Copilot in the cloud with dotfiles",
+    "repo": "musfira-ai-customize-github-copilot-in-the-cloud-with-dotfiles"
+  },
+  "7c4ead4270bd39a3": {
+    "title": "GitHub Copilot app versions now available in the usage metrics API",
+    "repo": "musfira-ai-github-copilot-app-versions-now-available-in-the-usage-metri"
   }
 }
