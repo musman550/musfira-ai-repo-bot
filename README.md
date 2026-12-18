@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 304
-**Last updated:** 2026-12-17
+**Total repos published:** 307
+**Last updated:** 2026-12-18
 
 ## Catalog
 
@@ -64,7 +64,9 @@
 - [Copilot code review: Dependency vulnerability and license compliance scans](https://github.com/musman550/musfira-ai-copilot-code-review-dependency-vulnerability-and-license-com)
 - [Copilot code review: New organization billing options and controls](https://github.com/musman550/musfira-ai-copilot-code-review-new-organization-billing-options-and-con)
 - [Copilot impact dashboard now shows feature engagement](https://github.com/musman550/musfira-ai-copilot-impact-dashboard-now-shows-feature-engagement)
+- [Corrected VS Code agent counts in Copilot usage metrics](https://github.com/musman550/musfira-ai-corrected-vs-code-agent-counts-in-copilot-usage-metrics)
 - [Custom skills, agents, and MCP servers in usage metrics API](https://github.com/musman550/musfira-ai-custom-skills-agents-and-mcp-servers-in-usage-metrics-api)
+- [Customize GitHub Copilot in the cloud with dotfiles](https://github.com/musman550/musfira-ai-customize-github-copilot-in-the-cloud-with-dotfiles)
 - [DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency](https://github.com/musman550/musfira-ai-daisyrose-27b-pushing-the-frontier-of-post-training-efficien)
 - [Debunking Cohere's claim of Qwen 3.8 Flash Next uploading to Alibaba remote URL](https://github.com/musman550/musfira-ai-debunking-coheres-claim-of-qwen-38-flash-next-uploading-to-a)
 - [Decision 3.0: open, multimodal decision models from 0.6B to 27B. Ranks #1 on both Jev Decision Index boards](https://github.com/musman550/musfira-ai-decision-30-open-multimodal-decision-models-from-06b-to-27b)
@@ -107,6 +109,7 @@
 - [GitHub Actions: Early September 2026 updates](https://github.com/musman550/musfira-ai-github-actions-early-september-2026-updates)
 - [GitHub App improvements for least privilege and management](https://github.com/musman550/musfira-ai-github-app-improvements-for-least-privilege-and-management)
 - [GitHub Copilot app, Universe releases](https://github.com/musman550/musfira-ai-github-copilot-app-universe-releases)
+- [GitHub Copilot app versions now available in the usage metrics API](https://github.com/musman550/musfira-ai-github-copilot-app-versions-now-available-in-the-usage-metri)
 - [GitHub Copilot in VS Code, November 2026 releases](https://github.com/musman550/musfira-ai-github-copilot-in-vs-code-november-2026-releases)
 - [GitHub Copilot is now available in JetBrains Air](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-jetbrains-air)
 - [GitHub Copilot is now available in Xcode’s coding assistant](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-xcodes-coding-assistant)
