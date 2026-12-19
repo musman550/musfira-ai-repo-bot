@@ -1226,5 +1226,17 @@
   "7c4ead4270bd39a3": {
     "title": "GitHub Copilot app versions now available in the usage metrics API",
     "repo": "musfira-ai-github-copilot-app-versions-now-available-in-the-usage-metri"
+  },
+  "75bda9a8665a916a": {
+    "title": "GitHub Apps now trust Actions workflows as credentials",
+    "repo": "musfira-ai-github-apps-now-trust-actions-workflows-as-credentials"
+  },
+  "6a058a07ca57626e": {
+    "title": "AI Scan adds alerts for weak and classical cryptography",
+    "repo": "musfira-ai-ai-scan-adds-alerts-for-weak-and-classical-cryptography"
+  },
+  "5218cd471f240c68": {
+    "title": "Separate policy for Copilot in GitHub Mobile",
+    "repo": "musfira-ai-separate-policy-for-copilot-in-github-mobile"
   }
 }
