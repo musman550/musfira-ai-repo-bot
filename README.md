@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 307
-**Last updated:** 2026-12-18
+**Total repos published:** 310
+**Last updated:** 2026-12-19
 
 ## Catalog
 
@@ -22,6 +22,7 @@
 - [Agentic autofix now uses Copilot Memory](https://github.com/musman550/musfira-ai-agentic-autofix-now-uses-copilot-memory)
 - [Agnes-AI/Agnes-3.0-Flash 33B Multimodal, AA score: 36](https://github.com/musman550/musfira-ai-agnes-aiagnes-30-flash-33b-multimodal-aa-score-36)
 - [AI labs report benchmark scores 6.4% higher than independent testers, on average](https://github.com/musman550/musfira-ai-ai-labs-report-benchmark-scores-64-higher-than-independent-t)
+- [AI Scan adds alerts for weak and classical cryptography](https://github.com/musman550/musfira-ai-ai-scan-adds-alerts-for-weak-and-classical-cryptography)
 - [AI Scan for pull request APIs in public preview](https://github.com/musman550/musfira-ai-ai-scan-for-pull-request-apis-in-public-preview)
 - [Amazon Is Allegedly Canceling GPU Orders And, In Rare Cases, Closing Accounts For Purchasing Compute Hardware; Tim Sweeney Also A Victim Of This Practice](https://github.com/musman550/musfira-ai-amazon-is-allegedly-canceling-gpu-orders-and-in-rare-cases-c)
 - [and then they came for the used server RAM.](https://github.com/musman550/musfira-ai-and-then-they-came-for-the-used-server-ram)
@@ -108,6 +109,7 @@
 - [GGUFs in transformers natively!](https://github.com/musman550/musfira-ai-ggufs-in-transformers-natively)
 - [GitHub Actions: Early September 2026 updates](https://github.com/musman550/musfira-ai-github-actions-early-september-2026-updates)
 - [GitHub App improvements for least privilege and management](https://github.com/musman550/musfira-ai-github-app-improvements-for-least-privilege-and-management)
+- [GitHub Apps now trust Actions workflows as credentials](https://github.com/musman550/musfira-ai-github-apps-now-trust-actions-workflows-as-credentials)
 - [GitHub Copilot app, Universe releases](https://github.com/musman550/musfira-ai-github-copilot-app-universe-releases)
 - [GitHub Copilot app versions now available in the usage metrics API](https://github.com/musman550/musfira-ai-github-copilot-app-versions-now-available-in-the-usage-metri)
 - [GitHub Copilot in VS Code, November 2026 releases](https://github.com/musman550/musfira-ai-github-copilot-in-vs-code-november-2026-releases)
@@ -257,6 +259,7 @@
 - [Security extension for the GitHub Copilot app](https://github.com/musman550/musfira-ai-security-extension-for-the-github-copilot-app)
 - [Security risk assessments run automatically on GitHub Team](https://github.com/musman550/musfira-ai-security-risk-assessments-run-automatically-on-github-team)
 - [Selected models in GitHub Copilot deprecated](https://github.com/musman550/musfira-ai-selected-models-in-github-copilot-deprecated)
+- [Separate policy for Copilot in GitHub Mobile](https://github.com/musman550/musfira-ai-separate-policy-for-copilot-in-github-mobile)
 - [Shared agentic work with GitHub Copilot in Microsoft Teams](https://github.com/musman550/musfira-ai-shared-agentic-work-with-github-copilot-in-microsoft-teams)
 - [So relevant](https://github.com/musman550/musfira-ai-so-relevant)
 - [Someone is running Qwen 27B at ~20 tok/s on a jailbroken PS5's GPU](https://github.com/musman550/musfira-ai-someone-is-running-qwen-27b-at-20-toks-on-a-jailbroken-ps5s)
