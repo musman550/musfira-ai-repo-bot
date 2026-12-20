@@ -1238,5 +1238,13 @@
   "5218cd471f240c68": {
     "title": "Separate policy for Copilot in GitHub Mobile",
     "repo": "musfira-ai-separate-policy-for-copilot-in-github-mobile"
+  },
+  "e9694beef2c76760": {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "repo": "musfira-ai-granite-switch-412-augmenting-frontier-models-with-granite-s"
+  },
+  "faec9997a61bc3a5": {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "repo": "musfira-ai-arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt"
   }
 }
