@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 310
-**Last updated:** 2026-12-19
+**Total repos published:** 312
+**Last updated:** 2026-12-20
 
 ## Catalog
 
@@ -29,6 +29,7 @@
 - [Anthropic is doing free publicity for GLM again](https://github.com/musman550/musfira-ai-anthropic-is-doing-free-publicity-for-glm-again)
 - [Anyone feel like reverse-engineering CUDA?](https://github.com/musman550/musfira-ai-anyone-feel-like-reverse-engineering-cuda)
 - [Apple introduces new Mac Studio with M5 Max and M5 Ultra - up to 512GB of unified memory](https://github.com/musman550/musfira-ai-apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra---u)
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://github.com/musman550/musfira-ai-arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt)
 - [Automate SSO authorization for classic PATs and SSH keys](https://github.com/musman550/musfira-ai-automate-sso-authorization-for-classic-pats-and-ssh-keys)
 - [BAAI/AREX-2 - 27B - Agent model based on Qwen3.8 27B](https://github.com/musman550/musfira-ai-baaiarex-2---27b---agent-model-based-on-qwen38-27b)
 - [Best Local LLMs - August 2026](https://github.com/musman550/musfira-ai-best-local-llms---august-2026)
@@ -134,6 +135,7 @@
 - [GPT-6.3 Astra in GitHub Copilot](https://github.com/musman550/musfira-ai-gpt-63-astra-in-github-copilot)
 - [Granite 4.2 LLMs: How They're Built](https://github.com/musman550/musfira-ai-granite-42-llms-how-theyre-built)
 - [Granite Switch 4.1.1 — Update models like you update software](https://github.com/musman550/musfira-ai-granite-switch-411-update-models-like-you-update-software)
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://github.com/musman550/musfira-ai-granite-switch-412-augmenting-frontier-models-with-granite-s)
 - [Grok 4.7 is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-grok-47-is-now-available-in-github-copilot)
 - [Harness Leaderboard - Kimi Code, Hermes, Pi, Claude Code, Codex, and Others Were Benchmarked Against Terminal Bench 2.1 & Deep SWE 1.1](https://github.com/musman550/musfira-ai-harness-leaderboard---kimi-code-hermes-pi-claude-code-codex)
 - [Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!](https://github.com/musman550/musfira-ai-have-8-gb-of-vram-and-32-gb-of-ram-you-can-run-qwen-38-flash)
@@ -339,15 +341,3 @@ Every day this bot:
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-
-<!-- BRANDING:START -->
-
----
-
-🌐 Website: [musfiraai.com](https://musfiraai.com/)
-
-* ▶️ YouTube: [Automate With Musfira AI](https://www.youtube.com/@automatewithmusfiraai)
-* 💼 LinkedIn: [Musfira AI](https://www.linkedin.com/in/musfira-ai-b3218b39b)
-* 📸 Instagram: [@musma_n55](https://instagram.com/musma_n55)
-
-<!-- BRANDING:END -->
