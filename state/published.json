@@ -1246,5 +1246,13 @@
   "faec9997a61bc3a5": {
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "repo": "musfira-ai-arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt"
+  },
+  "7b9e432b696de868": {
+    "title": "GitHub Copilot models deprecated on December 18, 2026",
+    "repo": "musfira-ai-github-copilot-models-deprecated-on-december-18-2026"
+  },
+  "0e44ec27d005460d": {
+    "title": "Code scanning webhook for completed SARIF uploads",
+    "repo": "musfira-ai-code-scanning-webhook-for-completed-sarif-uploads"
   }
 }
