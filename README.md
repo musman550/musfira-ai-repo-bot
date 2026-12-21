@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 312
-**Last updated:** 2026-12-20
+**Total repos published:** 314
+**Last updated:** 2026-12-21
 
 ## Catalog
 
@@ -53,6 +53,7 @@
 - [Claude Opus 5.5 is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-opus-55-is-now-available-in-github-copilot)
 - [Claude Sonnet 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-sonnet-55-in-github-copilot)
 - [Code coverage uploads now flag invalid report formats](https://github.com/musman550/musfira-ai-code-coverage-uploads-now-flag-invalid-report-formats)
+- [Code scanning webhook for completed SARIF uploads](https://github.com/musman550/musfira-ai-code-scanning-webhook-for-completed-sarif-uploads)
 - [CodeQL 2.27.2 improves C++, Go, Rust, and JavaScript analysis](https://github.com/musman550/musfira-ai-codeql-2272-improves-c-go-rust-and-javascript-analysis)
 - [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://github.com/musman550/musfira-ai-codeql-22756-improves-precision-and-updates-bundled-jdk)
 - [CodeQL changes for macOS 27, Xcode 27, and Swift 6.4](https://github.com/musman550/musfira-ai-codeql-changes-for-macos-27-xcode-27-and-swift-64)
@@ -117,6 +118,7 @@
 - [GitHub Copilot is now available in JetBrains Air](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-jetbrains-air)
 - [GitHub Copilot is now available in Xcode’s coding assistant](https://github.com/musman550/musfira-ai-github-copilot-is-now-available-in-xcodes-coding-assistant)
 - [GitHub Copilot is now generally available in Xcode](https://github.com/musman550/musfira-ai-github-copilot-is-now-generally-available-in-xcode)
+- [GitHub Copilot models deprecated on December 18, 2026](https://github.com/musman550/musfira-ai-github-copilot-models-deprecated-on-december-18-2026)
 - [GitHub Copilot weekly releases — August 31](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-august-31)
 - [GitHub Copilot weekly releases — November 2](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-november-2)
 - [GitHub Copilot weekly releases — October 5](https://github.com/musman550/musfira-ai-github-copilot-weekly-releases-october-5)
