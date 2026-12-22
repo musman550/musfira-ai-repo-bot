@@ -1254,5 +1254,13 @@
   "0e44ec27d005460d": {
     "title": "Code scanning webhook for completed SARIF uploads",
     "repo": "musfira-ai-code-scanning-webhook-for-completed-sarif-uploads"
+  },
+  "049f96852d68cbb8": {
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "repo": "musfira-ai-claude-opus-56-and-claude-sonnet-56-in-github-copilot"
+  },
+  "64b48ec7c7aad426": {
+    "title": "Email notification fixes on github.com",
+    "repo": "musfira-ai-email-notification-fixes-on-githubcom"
   }
 }
