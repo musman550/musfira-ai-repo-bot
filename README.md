@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 314
-**Last updated:** 2026-12-21
+**Total repos published:** 316
+**Last updated:** 2026-12-22
 
 ## Catalog
 
@@ -51,6 +51,7 @@
 - [Claude Haiku 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-haiku-55-in-github-copilot)
 - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.com/musman550/musfira-ai-claude-opus-48-fast-deprecated-on-november-30-2026)
 - [Claude Opus 5.5 is now available in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-opus-55-is-now-available-in-github-copilot)
+- [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-opus-56-and-claude-sonnet-56-in-github-copilot)
 - [Claude Sonnet 5.5 in GitHub Copilot](https://github.com/musman550/musfira-ai-claude-sonnet-55-in-github-copilot)
 - [Code coverage uploads now flag invalid report formats](https://github.com/musman550/musfira-ai-code-coverage-uploads-now-flag-invalid-report-formats)
 - [Code scanning webhook for completed SARIF uploads](https://github.com/musman550/musfira-ai-code-scanning-webhook-for-completed-sarif-uploads)
@@ -91,6 +92,7 @@
 - [Does Your Model Run on AWS Trainium? Look It Up](https://github.com/musman550/musfira-ai-does-your-model-run-on-aws-trainium-look-it-up)
 - [Don’t buy a $9K RTX 5090.... instead.](https://github.com/musman550/musfira-ai-dont-buy-a-9k-rtx-5090-instead)
 - [Download GitHub Code Quality license usage as a CSV](https://github.com/musman550/musfira-ai-download-github-code-quality-license-usage-as-a-csv)
+- [Email notification fixes on github.com](https://github.com/musman550/musfira-ai-email-notification-fixes-on-githubcom)
 - [EMU deletions fix](https://github.com/musman550/musfira-ai-emu-deletions-fix)
 - [Enforce GitHub Advanced Security configurations](https://github.com/musman550/musfira-ai-enforce-github-advanced-security-configurations)
 - [Ensemble forecasting with IBM Granite time-series models](https://github.com/musman550/musfira-ai-ensemble-forecasting-with-ibm-granite-time-series-models)
