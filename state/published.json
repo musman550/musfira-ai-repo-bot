@@ -1262,5 +1262,17 @@
   "64b48ec7c7aad426": {
     "title": "Email notification fixes on github.com",
     "repo": "musfira-ai-email-notification-fixes-on-githubcom"
+  },
+  "86a4d882e9468554": {
+    "title": "Secret scanning adds a detector for Confluent",
+    "repo": "musfira-ai-secret-scanning-adds-a-detector-for-confluent"
+  },
+  "3e5670dd0cd9bc70": {
+    "title": "Public monitoring adds alerts for generic patterns",
+    "repo": "musfira-ai-public-monitoring-adds-alerts-for-generic-patterns"
+  },
+  "2a12cafdd0a4bf20": {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "repo": "musfira-ai-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo"
   }
 }
