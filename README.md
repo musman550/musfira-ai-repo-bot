@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 316
-**Last updated:** 2026-12-22
+**Total repos published:** 319
+**Last updated:** 2026-12-23
 
 ## Catalog
 
@@ -18,6 +18,7 @@
 - [Actions for ARM32 Linux & Windows retirement](https://github.com/musman550/musfira-ai-actions-for-arm32-linux-windows-retirement)
 - [add GLM-5.3-Flash (GLM5-Next) support by timkhronos · Pull Request #27773 · ggml-org/llama.cpp](https://github.com/musman550/musfira-ai-add-glm-53-flash-glm5-next-support-by-timkhronos-pull-reques)
 - [Add VS Code Agents to Copilot usage metrics](https://github.com/musman550/musfira-ai-add-vs-code-agents-to-copilot-usage-metrics)
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://github.com/musman550/musfira-ai-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo)
 - [Agentic autofix for code scanning alerts general availability](https://github.com/musman550/musfira-ai-agentic-autofix-for-code-scanning-alerts-general-availabilit)
 - [Agentic autofix now uses Copilot Memory](https://github.com/musman550/musfira-ai-agentic-autofix-now-uses-copilot-memory)
 - [Agnes-AI/Agnes-3.0-Flash 33B Multimodal, AA score: 36](https://github.com/musman550/musfira-ai-agnes-aiagnes-30-flash-33b-multimodal-aa-score-36)
@@ -229,6 +230,7 @@
 - [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://github.com/musman550/musfira-ai-programmatic-inference-compiling-requests-into-self-verifyin)
 - [Programmatic tool calling in GitHub Copilot](https://github.com/musman550/musfira-ai-programmatic-tool-calling-in-github-copilot)
 - [PSA: DeepSeek V4.1 Flash habitually exfiltrates API keys. It is dangerously misaligned and may be hazardous to use](https://github.com/musman550/musfira-ai-psa-deepseek-v41-flash-habitually-exfiltrates-api-keys-it-is)
+- [Public monitoring adds alerts for generic patterns](https://github.com/musman550/musfira-ai-public-monitoring-adds-alerts-for-generic-patterns)
 - [Purpose-built model for leaked secret detection](https://github.com/musman550/musfira-ai-purpose-built-model-for-leaked-secret-detection)
 - [Qwen 3.8 27b be like...](https://github.com/musman550/musfira-ai-qwen-38-27b-be-like)
 - [Qwen 3.8 27B in 9th position on code arena. Gemma 4 31B is 80th.](https://github.com/musman550/musfira-ai-qwen-38-27b-in-9th-position-on-code-arena-gemma-4-31b-is-80t)
@@ -259,6 +261,7 @@
 - [Run fast, private agents on-device with LFM2.5-24B-A2B](https://github.com/musman550/musfira-ai-run-fast-private-agents-on-device-with-lfm25-24b-a2b)
 - [S3 audit log streaming with OpenID Connect expands to GHE.com](https://github.com/musman550/musfira-ai-s3-audit-log-streaming-with-openid-connect-expands-to-ghecom)
 - [Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline](https://github.com/musman550/musfira-ai-scaling-indic-pretraining-28-trillion-tokens-and-an-open-dat)
+- [Secret scanning adds a detector for Confluent](https://github.com/musman550/musfira-ai-secret-scanning-adds-a-detector-for-confluent)
 - [Secret scanning adds detectors for Datadog and Siemens](https://github.com/musman550/musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens)
 - [Secret scanning upgrades detectors, adds SpaceX as partner](https://github.com/musman550/musfira-ai-secret-scanning-upgrades-detectors-adds-spacex-as-partner)
 - [Security advisory permissions are now generally available](https://github.com/musman550/musfira-ai-security-advisory-permissions-are-now-generally-available)
