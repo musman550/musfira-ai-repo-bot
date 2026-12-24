@@ -1274,5 +1274,9 @@
   "2a12cafdd0a4bf20": {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "repo": "musfira-ai-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo"
+  },
+  "eedaf9c3395de085": {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "repo": "musfira-ai-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for"
   }
 }
