@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 319
-**Last updated:** 2026-12-23
+**Total repos published:** 320
+**Last updated:** 2026-12-24
 
 ## Catalog
 
@@ -283,6 +283,7 @@
 - [Tencent/Hy4-preview 770B-A49B weight dropped](https://github.com/musman550/musfira-ai-tencenthy4-preview-770b-a49b-weight-dropped)
 - [Terminal Bench 4.0 just dropped, GLM-5.3 is at the same level as Fable 5, accounting for margin of error](https://github.com/musman550/musfira-ai-terminal-bench-40-just-dropped-glm-53-is-at-the-same-level-a)
 - [The Agent Said It Was Done. The Database Disagreed.](https://github.com/musman550/musfira-ai-the-agent-said-it-was-done-the-database-disagreed)
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://github.com/musman550/musfira-ai-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for)
 - [The model that didn't exist, so you made it yourself](https://github.com/musman550/musfira-ai-the-model-that-didnt-exist-so-you-made-it-yourself)
 - [The new GitHub Copilot experience in Slack](https://github.com/musman550/musfira-ai-the-new-github-copilot-experience-in-slack)
 - [Think you're going to get cheap DDR5 RAM? Think again, even if prices fall, scalper bots now outnumber shoppers 10 to 1 and will keep prices high](https://github.com/musman550/musfira-ai-think-youre-going-to-get-cheap-ddr5-ram-think-again-even-if)
