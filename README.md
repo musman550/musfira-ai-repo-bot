@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 320
-**Last updated:** 2026-12-24
+**Total repos published:** 322
+**Last updated:** 2026-12-26
 
 ## Catalog
 
@@ -32,6 +32,7 @@
 - [Apple introduces new Mac Studio with M5 Max and M5 Ultra - up to 512GB of unified memory](https://github.com/musman550/musfira-ai-apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra---u)
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://github.com/musman550/musfira-ai-arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt)
 - [Automate SSO authorization for classic PATs and SSH keys](https://github.com/musman550/musfira-ai-automate-sso-authorization-for-classic-pats-and-ssh-keys)
+- [Automations cron trigger and more in Copilot for JetBrains](https://github.com/musman550/musfira-ai-automations-cron-trigger-and-more-in-copilot-for-jetbrains)
 - [BAAI/AREX-2 - 27B - Agent model based on Qwen3.8 27B](https://github.com/musman550/musfira-ai-baaiarex-2---27b---agent-model-based-on-qwen38-27b)
 - [Best Local LLMs - August 2026](https://github.com/musman550/musfira-ai-best-local-llms---august-2026)
 - [Best Local Vision Language Models - August 2026](https://github.com/musman550/musfira-ai-best-local-vision-language-models---august-2026)
@@ -262,6 +263,7 @@
 - [S3 audit log streaming with OpenID Connect expands to GHE.com](https://github.com/musman550/musfira-ai-s3-audit-log-streaming-with-openid-connect-expands-to-ghecom)
 - [Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline](https://github.com/musman550/musfira-ai-scaling-indic-pretraining-28-trillion-tokens-and-an-open-dat)
 - [Secret scanning adds a detector for Confluent](https://github.com/musman550/musfira-ai-secret-scanning-adds-a-detector-for-confluent)
+- [Secret scanning adds CrowdStrike and GoDaddy detectors](https://github.com/musman550/musfira-ai-secret-scanning-adds-crowdstrike-and-godaddy-detectors)
 - [Secret scanning adds detectors for Datadog and Siemens](https://github.com/musman550/musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens)
 - [Secret scanning upgrades detectors, adds SpaceX as partner](https://github.com/musman550/musfira-ai-secret-scanning-upgrades-detectors-adds-spacex-as-partner)
 - [Security advisory permissions are now generally available](https://github.com/musman550/musfira-ai-security-advisory-permissions-are-now-generally-available)
