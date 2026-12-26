@@ -1278,5 +1278,13 @@
   "eedaf9c3395de085": {
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "repo": "musfira-ai-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for"
+  },
+  "7866b950c26cd5ba": {
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "repo": "musfira-ai-automations-cron-trigger-and-more-in-copilot-for-jetbrains"
+  },
+  "b0566faf20837aea": {
+    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+    "repo": "musfira-ai-secret-scanning-adds-crowdstrike-and-godaddy-detectors"
   }
 }
