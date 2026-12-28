@@ -3,8 +3,8 @@
 > The automation engine that researches AI/automation trends daily and
 > publishes a fully documented, MIT-licensed starter repo for each one.
 
-**Total repos published:** 322
-**Last updated:** 2026-12-26
+**Total repos published:** 323
+**Last updated:** 2026-12-28
 
 ## Catalog
 
@@ -263,6 +263,7 @@
 - [S3 audit log streaming with OpenID Connect expands to GHE.com](https://github.com/musman550/musfira-ai-s3-audit-log-streaming-with-openid-connect-expands-to-ghecom)
 - [Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline](https://github.com/musman550/musfira-ai-scaling-indic-pretraining-28-trillion-tokens-and-an-open-dat)
 - [Secret scanning adds a detector for Confluent](https://github.com/musman550/musfira-ai-secret-scanning-adds-a-detector-for-confluent)
+- [Secret scanning adds Anthropic and Baseten detectors](https://github.com/musman550/musfira-ai-secret-scanning-adds-anthropic-and-baseten-detectors)
 - [Secret scanning adds CrowdStrike and GoDaddy detectors](https://github.com/musman550/musfira-ai-secret-scanning-adds-crowdstrike-and-godaddy-detectors)
 - [Secret scanning adds detectors for Datadog and Siemens](https://github.com/musman550/musfira-ai-secret-scanning-adds-detectors-for-datadog-and-siemens)
 - [Secret scanning upgrades detectors, adds SpaceX as partner](https://github.com/musman550/musfira-ai-secret-scanning-upgrades-detectors-adds-spacex-as-partner)
