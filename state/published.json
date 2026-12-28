@@ -1286,5 +1286,9 @@
   "b0566faf20837aea": {
     "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
     "repo": "musfira-ai-secret-scanning-adds-crowdstrike-and-godaddy-detectors"
+  },
+  "ef6109d51a13aae6": {
+    "title": "Secret scanning adds Anthropic and Baseten detectors",
+    "repo": "musfira-ai-secret-scanning-adds-anthropic-and-baseten-detectors"
   }
 }
